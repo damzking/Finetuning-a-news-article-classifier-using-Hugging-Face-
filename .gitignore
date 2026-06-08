@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/raw/*.csv
+data/raw/*.jsonl
+data/processed/
+models/
+checkpoints/
+*.zip
+.ipynb_checkpoints/
