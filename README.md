@@ -1,22 +1,17 @@
 # Nigerian News Sentiment Classification
 
-This project collects Nigerian news metadata for manual sentiment annotation and
-later model fine-tuning. The first supported source is
-[Punch](https://punchng.com).
+This project collects Nigerian news articles, labels their event sentiment, and
+fine-tunes `Davlan/afro-xlmr-large` for three-class classification. The first
+supported source is [Punch](https://punchng.com).
 
 ## Label definition
 
-The target is the **tone of the reporting**, not whether the underlying event is
-good or bad:
+The target is the overall sentiment of the event or situation described by the
+headline and opening paragraphs:
 
-- `positive`: the writer presents the subject with clearly favorable,
-  approving, hopeful, or celebratory language.
-- `negative`: the writer presents the subject with clearly critical,
-  disapproving, pessimistic, or alarming language.
-- `neutral`: the report is mainly factual or balanced, even when the event being
-  reported is tragic or beneficial.
-
-For example, a factual report about a fatal accident is usually `neutral`.
+- `positive`: beneficial, successful, hopeful, or improving events.
+- `negative`: harmful, tragic, threatening, or deteriorating events.
+- `neutral`: routine, mixed, or unclear events without a strong outcome.
 
 ## Setup
 
@@ -67,3 +62,12 @@ Open the generated CSV in a spreadsheet and fill the `label` column using
 Do not use an existing generic sentiment model to create the final labels.
 That would teach the fine-tuned model the generic model's mistakes rather than
 create a Nigerian-news gold dataset.
+
+## Fine-tuning
+
+The Colab-ready notebook is:
+
+`notebooks/nigerian_news_sentiment_colab.ipynb`
+
+Upload the notebook to Google Colab, enable a GPU, run the cells in order, and
+upload the labeled `punch_articles.csv` file when prompted.
