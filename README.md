@@ -71,3 +71,9 @@ The Colab-ready notebook is:
 
 Upload the notebook to Google Colab, enable a GPU, run the cells in order, and
 upload the labeled `punch_articles.csv` file when prompted.
+
+## Public dataset
+
+`data/public/punch_article_labels.csv` contains article metadata and sentiment
+labels without republishing Punch article text. Use each URL with the collector
+to reconstruct excerpts for permitted private research.

@@ -3,6 +3,8 @@ __pycache__/
 *.py[cod]
 data/raw/*.csv
 data/raw/*.jsonl
+!data/public/
+!data/public/*.csv
 data/processed/
 models/
 checkpoints/
